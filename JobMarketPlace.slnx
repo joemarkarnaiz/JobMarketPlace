@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JobMarketPlace.API/JobMarketPlace.API.csproj" />
+  <Project Path="JobMarketPlace.Persistence/JobMarketPlace.Persistence.csproj" />
+  <Project Path="JobMarketPlace.Tests/JobMarketPlace.Tests.csproj" />
+</Solution>
